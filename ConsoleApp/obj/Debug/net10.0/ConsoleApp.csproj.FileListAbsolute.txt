@@ -12,3 +12,4 @@
 /home/misha/Projects/OOP/OOPLab1/ConsoleApp/obj/Debug/net10.0/ConsoleApp.pdb
 /home/misha/Projects/OOP/OOPLab1/ConsoleApp/obj/Debug/net10.0/ConsoleApp.genruntimeconfig.cache
 /home/misha/Projects/OOP/OOPLab1/ConsoleApp/obj/Debug/net10.0/ref/ConsoleApp.dll
+/home/misha/Projects/OOP/OOPLab1/ConsoleApp/obj/Debug/net10.0/ConsoleApp.sourcelink.json

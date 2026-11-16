@@ -1,0 +1,15 @@
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/bin/Debug/net10.0-windows/WinFormsApp
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/bin/Debug/net10.0-windows/WinFormsApp.deps.json
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/bin/Debug/net10.0-windows/WinFormsApp.runtimeconfig.json
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/bin/Debug/net10.0-windows/WinFormsApp.dll
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/bin/Debug/net10.0-windows/WinFormsApp.pdb
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/WinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/WinFormsApp.AssemblyInfoInputs.cache
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/WinFormsApp.AssemblyInfo.cs
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/WinFormsApp.csproj.CoreCompileInputs.cache
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/WinFormsApp.sourcelink.json
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/WinFormsApp.dll
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/refint/WinFormsApp.dll
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/WinFormsApp.pdb
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/WinFormsApp.genruntimeconfig.cache
+/home/misha/Projects/OOP/OOPLab1/WinFormsApp/obj/Debug/net10.0-windows/ref/WinFormsApp.dll

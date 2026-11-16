@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "du084ahwUcA=",
+  "success": true,
+  "projectFilePath": "/home/misha/Projects/OOP/OOPLab1/ConsoleApp/ConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "/home/misha/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.14/microsoft.aspnetcore.app.ref.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

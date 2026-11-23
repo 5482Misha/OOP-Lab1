@@ -5,8 +5,28 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WpfApp"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="MainWindow" Height="450" Width="300">
     <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
 
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Grid.Column="0" Text="Значення x:"  VerticalAlignment="Center" Margin="15,15,25,25"/>
+        <TextBox Grid.Row="0" Grid.Column="1" x:Name="TextBoxX" Height="25" Width="110" Margin="0,0,0,0"/>
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Значення y:" VerticalAlignment="Center" Margin="15,15,25,25"/>
+        <TextBox Grid.Row="1" Grid.Column="1" x:Name="TextBoxY" Height="25" Width="110" Margin="0,0,0,0"/>
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="Значення z:" VerticalAlignment="Center" Margin="15,15,25,25"/>
+        <TextBox Grid.Row="2" Grid.Column="1" x:Name="TextBoxZ" Height="25" Width="110" Margin="0,0,0,0"/>
+        <Button Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2" 
+                Content="Обчислити" Width="130" Height="26" 
+                HorizontalAlignment="Center" Click="CalculateButton_Click"/>
     </Grid>
 </Window>

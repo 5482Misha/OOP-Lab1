@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/misha/Projects/OOP/OOPLab1/ConsoleApp/ConsoleApp.csproj": {}
+    "/home/misha/Projects/OOP/OOPLab2/ConsoleApp/ConsoleApp.csproj": {}
   },
   "projects": {
-    "/home/misha/Projects/OOP/OOPLab1/ConsoleApp/ConsoleApp.csproj": {
+    "/home/misha/Projects/OOP/OOPLab2/ConsoleApp/ConsoleApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/misha/Projects/OOP/OOPLab1/ConsoleApp/ConsoleApp.csproj",
+        "projectUniqueName": "/home/misha/Projects/OOP/OOPLab2/ConsoleApp/ConsoleApp.csproj",
         "projectName": "ConsoleApp",
-        "projectPath": "/home/misha/Projects/OOP/OOPLab1/ConsoleApp/ConsoleApp.csproj",
+        "projectPath": "/home/misha/Projects/OOP/OOPLab2/ConsoleApp/ConsoleApp.csproj",
         "packagesPath": "/home/misha/.nuget/packages/",
-        "outputPath": "/home/misha/Projects/OOP/OOPLab1/ConsoleApp/obj/",
+        "outputPath": "/home/misha/Projects/OOP/OOPLab2/ConsoleApp/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/misha/.nuget/NuGet/NuGet.Config"
